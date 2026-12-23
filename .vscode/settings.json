@@ -1,0 +1,7 @@
+{
+  "files.autoSave": "onFocusChange",
+  "gitdoc.enabled": true,
+  "gitdoc.autoPush": "onCommit",
+  "gitdoc.pushMode": "push",
+  "gitdoc.commitValidationLevel": "none"
+}
