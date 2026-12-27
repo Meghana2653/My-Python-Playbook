@@ -24,3 +24,6 @@ print(len(m))
 print(m[0],  m[4])
 print(m.index(50))
 print(m.count(50))  
+
+max= 10 , 20 ,30, 40, 50
+print(max, type(max))
