@@ -1,6 +1,9 @@
 # complex , non- primitive
 # list, tuple, set, dict
 
+import math
+
+
 mark = [10, 20, 30, 40, 50]
 
 print(mark, type(mark))
@@ -41,3 +44,10 @@ d = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five'}
 print(d, type(d))  
 
 dict = {'math': 90, 'science': 80, 'english': 70, 'social': 60}
+print(dict, type(dict))  
+print(len(dict))
+print(dict['math'])
+
+dict['math'] = 100
+print(dict)
+print(dict['math'])  # This line has a typo; it should be print(dict['math'])
