@@ -10,3 +10,5 @@ print(mark[-1], mark[-5:])
 
 for score in mark:
     print(score)    
+
+mark.append(60)
