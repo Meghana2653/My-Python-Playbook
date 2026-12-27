@@ -34,6 +34,8 @@ print("-----------------------")
 for i in range(2,11,2):
     print(i, "is even") 
 
-for i in range(1, 31):
+for i in range(1, 51):
+    if(i == 21):
+        break
     if(i % 3 == 0):
         print(i)
