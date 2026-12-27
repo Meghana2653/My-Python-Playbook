@@ -12,3 +12,6 @@ for score in mark:
     print(score)    
 
 mark.append(60)
+print(mark)
+mark.insert(0, 5)
+print(mark)
