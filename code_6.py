@@ -5,4 +5,5 @@ mark = [10, 20, 30, 40, 50]
 
 print(mark, type(mark))
 print(len(mark))
-print(mark[0], mark[1], mark[2], mark[3], mark[4])
+print(mark[0],  mark[4])
+print(mark[-1], mark[-5])
