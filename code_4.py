@@ -24,3 +24,4 @@ print("Value of x after -= 3:", x)
 
 x *= 2  # equivalent to x = x * 2
 print("Value of x after *= 2:", x)
+
