@@ -15,3 +15,12 @@ mark.append(60)
 print(mark)
 mark.insert(0, 5)
 print(mark)
+
+
+# Tuple - immutable
+m = (10, 20, 30, 40, 50, 50)
+print(m, type(m))
+print(len(m))
+print(m[0],  m[4])
+print(m.index(50))
+print(m.count(50))  
