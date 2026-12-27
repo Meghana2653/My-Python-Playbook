@@ -33,3 +33,7 @@ for i in range(1, 11):
 print("-----------------------")
 for i in range(2,11,2):
     print(i, "is even") 
+
+for i in range(1, 31):
+    if(i % 3 == 0):
+        print(i)
