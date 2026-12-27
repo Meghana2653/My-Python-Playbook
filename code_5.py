@@ -1,4 +1,4 @@
-age =17
+age =19
 
 if age >= 18:
     print("You are eligible to vote.")
@@ -7,6 +7,13 @@ else:
 
 
 counter = 1
-while counter <= 100:
+while counter <= 10:
     print("You got the job")
     counter += 1
+
+i = 1
+while i <= 10:
+    print(i)
+    i += 1
+
+    
