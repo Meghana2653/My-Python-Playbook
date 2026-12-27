@@ -33,3 +33,11 @@ print(max, type(max))
 s = {10, 20, 30, 40, 50, 50}
 print(s, type(s))   
 print(len(s))
+
+
+# Dictionary - key value pair
+# dict = {key1: value1, key2: value2, key3: value3}
+d = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five'}
+print(d, type(d))  
+
+dict = {'math': 90, 'science': 80, 'english': 70, 'social': 60}
