@@ -53,3 +53,5 @@ print(dict)
 print(dict['math'])  # This line has a typo; it should be print(dict['math'])
 for key in dict:
     print(key, dict[key])   
+
+
