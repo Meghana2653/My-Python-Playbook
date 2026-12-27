@@ -8,3 +8,10 @@ def sum(a, b):
 
 result = sum(5, 10)
 print("Sum:", result)   
+
+def calc_gst(price):
+    gst = price * 0.18
+    return gst
+
+gst_amount = calc_gst(100)
+print("GST amount:", gst_amount)    
