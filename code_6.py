@@ -8,3 +8,5 @@ print(len(mark))
 print(mark[0],  mark[4])
 print(mark[-1], mark[-5:])
 
+for score in mark:
+    print(score)    
