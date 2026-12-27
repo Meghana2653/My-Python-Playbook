@@ -27,3 +27,9 @@ print(m.count(50))
 
 max= 10 , 20 ,30, 40, 50
 print(max, type(max))
+
+
+# Set - unordered, unique
+s = {10, 20, 30, 40, 50, 50}
+print(s, type(s))   
+print(len(s))
