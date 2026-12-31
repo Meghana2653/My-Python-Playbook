@@ -48,8 +48,13 @@ class Animal:
     def __init__(self, species, habitat):
         print(f"Creating an Animal: {species} that lives in {habitat}")
 
+a1 = Animal("Lion", "Savannah")  # Creating an object of the Animal class
+print(a1.species)  # Accessing the species attribute
+
 
 class Person:
     def __init__(self, name, age):  # Constructor method
         self.name = name  # Instance attribute
         self.age = age    # Instance attribute
+p1 = Person("Alice", 30)  # Creating an object
+print(p1.name)
