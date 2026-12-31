@@ -1,1 +1,20 @@
 # OOPS in python 
+
+# In Python, oops usually refers to OOPs (Object-Oriented Programming).
+
+# OOPs is a programming concept where we organize code using classes and objects.
+# 4 Main Pillars of OOPs
+# 1. Encapsulation – Wrapping data and methods together inside a class.
+# 2. Inheritance – One class acquiring properties and methods of another class.
+# 3. Polymorphism – One method behaving differently in different situations.
+# 4. Abstraction – Hiding implementation details and showing only essential features.
+# Basic OOPs Concepts
+# Concept	Meaning
+# Class	Blueprint for creating objects
+# Object	Instance of a class
+# Constructor	Initializes an object (__init__)
+# self	Refers to the current object
+# Method	Function inside a class
+# Attribute	Variable inside a class
+
+
