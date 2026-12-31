@@ -47,6 +47,8 @@ print(car1.brand)
 class Animal:
     def __init__(self, species, habitat):
         print(f"Creating an Animal: {species} that lives in {habitat}")
+        self.species = species  # Instance attribute
+        self.habitat = habitat  # Instance attribute
 
 a1 = Animal("Lion", "Savannah")  # Creating an object of the Animal class
 print(a1.species)  # Accessing the species attribute
@@ -57,4 +59,4 @@ class Person:
         self.name = name  # Instance attribute
         self.age = age    # Instance attribute
 p1 = Person("Alice", 30)  # Creating an object
-print(p1.name)
+print(p1.name , p1.age)  # Accessing attributes
