@@ -64,12 +64,12 @@ print(p1.name , p1.age)  # Accessing attributes
 print(p2.name , p2.age)  # Accessing attributes
 
 
-class Students:
+class Student:
     def __init__(self, fullname):
         self.name = fullname
 
     def hello(self):
         print("hello", self.name)
 
-ss1 = Student("karan")
-ss1.hello()
+s1 = Student("karan")
+s1.hello()
