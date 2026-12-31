@@ -18,3 +18,8 @@
 # Attribute	Variable inside a class
 
 
+class Student:
+    name = "John Doe"  # Class attribute
+
+s1 = Student()  # Creating an object of the Student class
+print(s1.name)  # Accessing the class attribute
