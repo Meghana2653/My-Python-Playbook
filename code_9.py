@@ -41,3 +41,5 @@ print(car1.brand)
 
 
 
+# --init-- function
+
