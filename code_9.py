@@ -23,3 +23,11 @@ class Student:
 
 s1 = Student()  # Creating an object of the Student class
 print(s1.name)  # Accessing the class attribute
+
+s2 = Student()  # Creating another object of the Student class
+print(s2.name)  # Accessing the class attribute for s2
+s2.name = "Jane Smith"  # Changing the class attribute for 
+s2
+print(s2.name)  # Accessing the modified class attribute for s2
+
+
