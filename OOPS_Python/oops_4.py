@@ -24,3 +24,21 @@ obj = Child()
 
 obj.house()  # Inherited method
 obj.car()    # Child's own method
+
+
+# Single Inheritance
+
+
+
+class Parent:
+    def house(self):
+        print("Parent owns a house")
+
+class Child(Parent):
+    def car(self):
+        print("Child owns a car")
+
+obj = Child()
+
+obj.house()
+obj.car()
