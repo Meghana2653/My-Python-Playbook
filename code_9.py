@@ -62,3 +62,14 @@ p1 = Person("Alice", 30)  # Creating an object
 p2 = Person("Bob", 25)    # Creating another object
 print(p1.name , p1.age)  # Accessing attributes
 print(p2.name , p2.age)  # Accessing attributes
+
+
+class Student:
+    def __init__(self, fullname):
+        self.name = fullname
+
+    def hello(self):
+        print("hello", self.name)
+
+s1 = Student("karan")
+s1.hello()
