@@ -73,3 +73,16 @@ class Student:
 
 s1 = Student("karan")
 s1.hello()
+
+
+# static method
+
+class Student:
+    @staticmethod
+    # decorator
+    def college():
+        print("ABC College")
+
+Student.college()
+s1 = Student("karan")
+s1.college()
