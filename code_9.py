@@ -43,3 +43,13 @@ print(car1.brand)
 
 # --init-- function
 
+
+class Animal:
+    def __init__(self, species, habitat):
+        print(f"Creating an Animal: {species} that lives in {habitat}")
+
+
+class Person:
+    def __init__(self, name, age):  # Constructor method
+        self.name = name  # Instance attribute
+        self.age = age    # Instance attribute
