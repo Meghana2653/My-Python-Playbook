@@ -31,10 +31,13 @@ s2
 print(s2.name)  # Accessing the modified class attribute for s2
 
 
-class Car:
+class Car:                     # class
     color = "pink"
     brand = "porsche"
 
-car1 = Car()
+car1 = Car()                   # odj
 print(car1.color)
 print(car1.brand)
+
+
+
