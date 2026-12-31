@@ -31,3 +31,10 @@ s2
 print(s2.name)  # Accessing the modified class attribute for s2
 
 
+class Car:
+    color = "pink"
+    brand = "porsche"
+
+car1 = Car()
+print(car1.color)
+print(car1.brand)
